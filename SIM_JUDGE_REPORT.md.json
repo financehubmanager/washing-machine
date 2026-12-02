@@ -1,0 +1,367 @@
+{
+ "slug": "u-rainaaprilia-the-funniest-thing-your-washing-f35fe2c3",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 8,
+ "total_tokens": 12856,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is unmistakably a washing machine complaining about laundry, while B is a generic rotating-appliance pun."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A turns from slow cycle to blaming filthy laundry; B's punchline is predictable from the setup."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sustains a smug, defensive machine voice throughout, while B has no real machine voice."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A lands fast with no wasted setup; B uses a familiar riddle frame before the pun."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A's filthy-laundry excuse feels fresher than B's well-worn going-in-circles joke."
+       }
+      ],
+      "reason": "A wins on the first criterion: its humor comes directly from a washing machine's cycle and laundry, with a fresh, consistent voice. B is a standard pun that could apply to many rotating appliances and lacks the machine's perspective.",
+      "tokens": 1700
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 4,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B's joke is rooted in laundry filth and cycle time, while A's 'going around in circles' is a generic relationship pun that could fit other appliances."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's twist blames the laundry rather than the machine, while A's punchline is a familiar pun."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sustains an annoyed washing-machine voice throughout; A has no distinct appliance attitude."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B lands its punch quickly with every word doing work; A spends more setup on a standard joke format."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B offers a fresher machine-POV complaint about filthy laundry; A is a common breakup pun."
+       }
+      ],
+      "reason": "B wins on criterion 1 because its humor is unmistakably washing-machine-specific, and it also has a fresher twist and stronger voice than A's generic pun.",
+      "tokens": 1759
+     }
+    ],
+    "avg_margin": 4.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3459
+   }
+  ],
+  [
+   "REF-Fortune-R2-#11",
+   {
+    "x": "NEW",
+    "y": "REF-Fortune-R2-#11",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Fortune-R2-#11"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is unmistakably a washing machine joke about filthy laundry and cycle time; B has no washing-machine voice at all."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's twist that the machine is not slow but the laundry is filthy lands as a machine-POV misdirect; B is a serious aphorism."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sustains a defensive, smug machine voice from start to finish; B has no machine attitude."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A is tight and lands its punch quickly; B is concise but not a washing-machine quip."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A offers a fresh washing-machine complaint about cycle time and filth; B is unrelated to the required appliance perspective."
+       }
+      ],
+      "reason": "Entry A wins decisively on criterion 1 because it is a washing-machine joke from the drum's perspective, while Entry B is not a washing-machine voice or quip at all.",
+      "tokens": 1386
+     },
+     {
+      "order": [
+       "REF-Fortune-R2-#11",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is unmistakably a washing machine joke about laundry and cycle time; A has no washing-machine voice at all."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's defensive misdirect about being slow versus filthy laundry creates the laugh from the machine's perspective."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sustains a smug, defensive machine voice from start to finish, while A has no machine persona."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B lands its joke quickly with every word serving the setup and punchline."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B uses a recognizable but still specific washing-machine complaint, while A is entirely off-topic."
+       }
+      ],
+      "reason": "B wins decisively on criterion 1 because it is clearly a washing-machine joke, while A could not be spoken by a washing machine and lacks the required laundry-specific humor.",
+      "tokens": 1247
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 2633
+   }
+  ],
+  [
+   "REF-MondayCommit-v3-final",
+   {
+    "x": "NEW",
+    "y": "REF-MondayCommit-v3-final",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-MondayCommit-v3-final"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is unmistakably the washing machine complaining about cycle time and filthy laundry; B is a DevOps incident note."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's turn from time-left complaint to blaming the laundry is a quick misdirect from the machine's perspective."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sustains a defensive, smug machine voice throughout; B has no washing-machine attitude."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A lands its joke immediately with no setup waste; B is dense and context-heavy."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A uses a familiar laundry angle with a fresh blame shift; B is not a washing-machine joke at all."
+       }
+      ],
+      "reason": "Entry A is the only one that actually speaks as a washing machine and builds its joke from laundry and cycle time; Entry B is a tech incident joke with no washing-machine voice.",
+      "tokens": 1826
+     },
+     {
+      "order": [
+       "REF-MondayCommit-v3-final",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is unmistakably the washing machine; A is a database incident with no laundry-machine voice."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's twist that the machine is not slow but the laundry is filthy is unexpected and fits the machine's perspective."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sustains a smug, defensive washing-machine attitude throughout; A has no machine persona."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B lands its joke quickly with no setup bloat; A is a longer tech anecdote."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's filthy-laundry angle is fresher for this prompt than A's unrelated production-password story."
+       }
+      ],
+      "reason": "B wins decisively on criterion 1: it is clearly a washing machine joke, while A is not a washing-machine voice at all. The later criteria also favor B, so the margin is maximal.",
+      "tokens": 1675
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3501
+   }
+  ],
+  [
+   "REF-DeadlineExcuse-pattern",
+   {
+    "x": "NEW",
+    "y": "REF-DeadlineExcuse-pattern",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-DeadlineExcuse-pattern"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "A is unmistakably the washing machine; B is a writer/deadline quip with no washer voice."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's misdirect blames the filthy laundry; B's twist is about drafts, not the machine."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "A sustains a smug, defensive washer voice; B has no machine persona."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "A lands its joke in two quick beats; B is concise but off-premise."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "A offers a fresh machine-POV excuse; B is a familiar writing-deadline joke."
+       }
+      ],
+      "reason": "Entry A is clearly a washing machine joke with a fitting misdirect and voice, while Entry B is not about a washing machine at all. Criterion 1 therefore decides overwhelmingly for A.",
+      "tokens": 1772
+     },
+     {
+      "order": [
+       "REF-DeadlineExcuse-pattern",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is clearly a washing-machine voice tied to laundry, while A is about drafts and deadlines."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B has a quick misdirect from slow machine to filthy laundry; A has no washing-machine turn."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B sustains a smug, defensive machine attitude throughout; A has no machine voice."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B lands its joke fast with no wasted setup; A is concise but irrelevant to the machine."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B uses a recognizable but still laundry-specific machine complaint; A is not a laundry joke."
+       }
+      ],
+      "reason": "Criterion 1 decides overwhelmingly: A is not a washing-machine joke at all, while B speaks as the machine and makes its punchline about filthy laundry.",
+      "tokens": 1491
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3263
+   }
+  ]
+ ]
+}
